@@ -13,3 +13,19 @@ I selected the North Central region for hosting my application/
 Question 3
 
 My application is hosted in the cloud.
+
+Lab 2 Controllers and Models
+
+Question 1
+
+The names of my added controllers are BooksController.cs and AuthorsController.cs
+
+Question 2
+
+The database will have 2 tables because I created 2 classes
+
+Question 3
+
+I created a model type for Authors and Books. Aurthors contains columns for ID and a string for author name.
+
+Books contains columns for ID, title, year, price and genre
