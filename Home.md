@@ -63,6 +63,6 @@ The Entity Framework maps key relationships with the foriegn key concept.
 
 Question 5
 
-The problem with circular references is that you have data from one table referencing another table and that same data referencing right back to the previous table. This does not allow the data to serialize.
+The problem with circular references is that you have data from one table referencing another table and that same data referencing right back to the previous table. This does not allow the data to serialize(storing data) or deserialize(retrive data).
 
 
