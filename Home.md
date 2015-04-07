@@ -44,4 +44,25 @@ Question 3
 
 The AddorUpdated command is how we make sure that we do not add data twice.
 
+Lab 4 Handeling Entity Relationships
+
+Question 1
+SQL queries show up in the output box of the Debug window
+
+Question 2
+
+The method IQueryable<Book> Get Books() controls if the entities are loaded.
+
+Question 3
+
+The column used in this project to connect the Author table and the book table is the AuthorId column. The AuthorId column in the book table would be referred to as the foriegn key because it in not part of the table but references back to the author table.
+
+Question 4
+
+The Entity Framework maps key relationships with the foriegn key concept. 
+
+Question 5
+
+The problem with circular references is that you have data from one table referencing another table and that same data referencing right back to the previous table. This does not allow the data to serialize.
+
 
