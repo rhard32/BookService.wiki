@@ -29,3 +29,19 @@ Question 3
 I created a model type for Authors and Books. Aurthors contains columns for ID and a string for author name.
 
 Books contains columns for ID, title, year, price and genre
+
+
+Lab 3 Seeding the Database
+
+Question 1
+The name of the class is Configuration.
+
+Question 2
+
+The name of the method used is Seed
+
+Question 3
+
+The AddorUpdated command is how we make sure that we do not add data twice.
+
+
