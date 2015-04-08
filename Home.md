@@ -65,4 +65,13 @@ Question 5
 
 The problem with circular references is that you have data from one table referencing another table and that same data referencing right back to the previous table. This does not allow the data to serialize(storing data) or deserialize(retrive data).
 
+Lab 5 Create Data Transfer Objects (DTOs)
+
+Question 1
+The select method says to take an instance the book (b) in my database books and change it into a DTO called BookDTO() that will have six coulumns ID, AuthorName, title, year, price, and genre in LINQ.
+
+Question 2
+I have no clue.
+
+
 
