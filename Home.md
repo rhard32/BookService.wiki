@@ -91,4 +91,16 @@ Knockout is a framework
 Question 3
 A view model is a javascript object that that holds the models ( a bucket that holds my model bucket).
 
+Lab 7
+Question 1
+The attribute makes a one way bind using data-bind
+
+Question 2
+The attribute makes a list with data-bind combined with a foreach
+
+Question 3
+The url is home/index
+
+The method is 
+
 
