@@ -16,6 +16,7 @@ My application is hosted in the cloud.
 
 Lab 2 Controllers and Models
 
+
 Question 1
 
 The names of my added controllers are BooksController.cs and AuthorsController.cs
@@ -73,5 +74,17 @@ The select method says to take an instance the book (b) in my database books and
 Question 2
 I have no clue.
 
+
+
+Lab 6 Introduction to JavaScript
+
+Question 1
+Install Package brings in the Knockout framework
+
+Question 2
+Knockout is a framework 
+
+Question 3
+A view model is a javascript object that that holds the model( a bucket that holds my model bucket).
 
 
