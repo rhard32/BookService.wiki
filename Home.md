@@ -74,6 +74,10 @@ The select method says to take an instance the book (b) in my database books and
 Question 2
 I have no clue.
 
+Question 3 
+
+The include method brings in a column from another table as part of the data statement.
+
 
 
 Lab 6 Introduction to JavaScript
@@ -85,6 +89,6 @@ Question 2
 Knockout is a framework 
 
 Question 3
-A view model is a javascript object that that holds the model( a bucket that holds my model bucket).
+A view model is a javascript object that that holds the models ( a bucket that holds my model bucket).
 
 
