@@ -96,11 +96,11 @@ Question 1
 The attribute makes a one way bind using data-bind
 
 Question 2
-The attribute makes a list with data-bind combined with a foreach
+The attribute is the <ul> more specifically the <ul class="list-unstyled" data-bind="foreach: books">  with <li>
 
 Question 3
-The url is home/index
+The url is /api/books/
 
-The method is 
+The method is function ajaxHelper(uri, method, data)
 
 
