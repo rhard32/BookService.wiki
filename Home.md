@@ -103,4 +103,16 @@ The url is /api/books/
 
 The method is function ajaxHelper(uri, method, data)
 
+Lab 8 
+
+Question 1
+ The “<!-- ko -->" manages the details binding
+
+Question 2
+The code knows when to display the details by the click feature added to data bind
+
+Question 3
+
+
+
 
