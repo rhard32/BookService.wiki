@@ -113,6 +113,17 @@ The code knows when to display the details by the click feature added to data bi
 
 Question 3
 
+Lab 9 Add Element
+
+Question 1
+
+
+Question 2
+
+
+Question 3
+The addBook function reads the current values of the data-bound form inputs to create a JSON object. Then it POSTs the JSON object to /api/books.
+
 
 
 
